@@ -1,0 +1,259 @@
+.title {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-size:20px;
+    color:white;
+}
+.title h3 {
+    margin:0;
+}
+.title h1 {
+    margin:0;
+}
+.home-page .title h1 {
+    font-size:clamp(3rem, 10vw, 8rem);
+}
+.about-page .title_about h1 {
+    font-size:clamp(2.5rem, 5.5vw, 4rem);
+    margin:0 0 20px;
+}
+.about-page .title_about {
+    width:min(86vw, 760px);
+    box-sizing:border-box;
+    padding:36px 44px;
+    position:relative;
+    text-align:center;
+    background:rgba(15, 15, 20, 0.62);
+    border:1px solid rgba(255, 255, 255, 0.2);
+    border-radius:20px;
+    box-shadow:0 18px 48px rgba(0, 0, 0, 0.3);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+}
+.about-page .title_about p {
+    margin:0;
+    font-family:Georgia, "Times New Roman", serif;
+    font-size:clamp(1rem, 1.5vw, 1.1rem);
+    line-height:1.75;
+    text-align:justify;
+    text-indent:1.5em;
+}
+body {
+    margin:0;
+    min-height:100vh;
+    display:grid;
+    place-items:center;
+    background-image:url("25ABT734__45725__51465.webp");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    flex-direction:column;
+    display:flex;
+}
+.about-page {
+    background-image:url("abstract-expressionism-vehemences-confrontees-9133030.webp");
+}
+.gallery-page {
+    position:relative;
+    isolation:isolate;
+}
+.gallery-page::before {
+    content:"";
+    position:fixed;
+    inset:-12px;
+    z-index:-1;
+    background-image:url("pexels-photo-2045158.avif");
+    background-size:cover;
+    background-position:center;
+    filter:blur(8px);
+}
+.content {
+    flex:1;
+    display:grid;
+    place-items:center;
+}
+.site-footer {
+    flex-shrink:0;
+    padding:14px 24px 20px;
+    color:rgba(255, 255, 255, 0.82);
+    font:13px/1.5 sans-serif;
+    text-align:center;
+    text-shadow:0 1px 6px rgba(0, 0, 0, 0.75);
+}
+.site-footer p {
+    margin:0;
+}
+.navbar {
+    width: min(100% - 48px, 1080px);
+    box-sizing: border-box;
+    margin: 24px auto 0;
+    padding: 10px;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:8px;
+    background: rgba(15, 15, 20, 0.68);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 999px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+.navbar a {
+    padding: 11px 18px;
+    border-radius: 999px;
+    color: rgba(255, 255, 255, 0.88);
+    text-decoration:none;
+    font-family:sans-serif;
+    font-size:15px;
+    font-weight:500;
+    letter-spacing:0.02em;
+    transition: color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+.navbar a:hover {
+    color:white;
+    background:rgba(255, 255, 255, 0.12);
+    transform:translateY(-1px);
+}
+.navbar a:focus-visible {
+    outline:2px solid white;
+    outline-offset:3px;
+}
+.navbar a:last-child {
+    margin-left:8px;
+    color:#17131a;
+    background:#f4d8df;
+    font-weight:600;
+}
+.navbar a:last-child:hover {
+    background:#ffeaf0;
+    transform:translateY(-1px);
+}
+@media (max-width: 520px) {
+    .home-page .title h1 {
+        font-size:clamp(3rem, 15vw, 5rem);
+    }
+    .navbar {
+        width:calc(100% - 24px);
+        margin-top:12px;
+        padding:6px;
+        gap:2px;
+        flex-wrap:wrap;
+        justify-content:center;
+        border-radius:24px;
+    }
+    .navbar a {
+        padding:9px 10px;
+        font-size:12px;
+    }
+    .navbar a:last-child {
+        margin-left:0;
+    }
+    .about-page .content {
+        box-sizing:border-box;
+        padding:24px 0;
+    }
+    .about-page .title_about {
+        width:calc(100% - 36px);
+        padding:24px 22px;
+    }
+    .about-page .title_about h1 {
+        font-size:clamp(2.1rem, 11vw, 3rem);
+    }
+    .about-page .title_about p {
+        line-height:1.6;
+        text-align:left;
+        text-indent:0;
+    }
+}
+.title_about {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-size:20px;
+    color:white;
+}
+.title_about h3 {
+    margin:0;
+}
+.title_about h1 {
+    margin:0;
+}
+.title_gallery {
+    color:white;
+    font-size: 30px;
+    margin-bottom:auto;
+}
+.gallery-page .gallery-content {
+    display:block;
+    width:min(1120px, calc(100% - 48px));
+    margin:24px auto 48px;
+}
+.gallery-page .title_gallery {
+    margin:0 0 28px;
+    text-align:center;
+    font-size:clamp(2rem, 5vw, 3rem);
+}
+.art-grid {
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:24px;
+}
+.art-card {
+    overflow:hidden;
+    color:white;
+    background:rgba(15, 15, 20, 0.72);
+    border:1px solid rgba(255, 255, 255, 0.22);
+    border-radius:18px;
+    box-shadow:0 12px 32px rgba(0, 0, 0, 0.25);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+}
+.art-card img {
+    display:block;
+    width:100%;
+    aspect-ratio:4 / 3;
+    object-fit:cover;
+}
+.art-info {
+    padding:18px;
+    font-family:sans-serif;
+}
+.art-info h2 {
+    margin:0 0 14px;
+    font-size:1.2rem;
+}
+.art-details {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    color:rgba(255, 255, 255, 0.78);
+    font-size:0.9rem;
+}
+.art-price {
+    color:#f4d8df;
+    font-weight:700;
+    white-space:nowrap;
+}
+@media (max-width: 800px) {
+    .art-grid {
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 520px) {
+    .gallery-page .gallery-content {
+        width:calc(100% - 32px);
+        margin:20px auto 32px;
+    }
+    .art-grid {
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+    .art-info {
+        padding:16px;
+    }
+}
